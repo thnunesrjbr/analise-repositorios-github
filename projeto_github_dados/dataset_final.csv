@@ -1,0 +1,21 @@
+id,repositorio,url,linguagem,estrelas,forks,itens_abertos,licenca,criado_em,ultimo_push,forks_por_100_estrelas,coletado_em_utc
+54346799,public-apis/public-apis,https://github.com/public-apis/public-apis,Python,503555,56968,3328,MIT,2016-03-20 23:49:42+00:00,2026-12-05 18:29:59+00:00,11.31,2026-12-08 02:12:11.326940+00:00
+13491895,EbookFoundation/free-programming-books,https://github.com/EbookFoundation/free-programming-books,Python,403432,67472,145,CC-BY-4.0,2013-10-11 06:50:37+00:00,2026-12-07 22:04:33+00:00,16.72,2026-12-08 02:12:11.326940+00:00
+83222441,donnemartin/system-design-primer,https://github.com/donnemartin/system-design-primer,Python,379638,59486,651,Não identificada,2017-02-26 16:15:28+00:00,2026-09-15 01:10:09+00:00,15.67,2026-12-08 02:12:11.326940+00:00
+21289110,vinta/awesome-python,https://github.com/vinta/awesome-python,Python,338673,29200,23,Não identificada,2014-06-27 21:00:06+00:00,2026-12-05 17:10:40+00:00,8.62,2026-12-08 02:12:11.326940+00:00
+88011908,practical-tutorials/project-based-learning,https://github.com/practical-tutorials/project-based-learning,Python,291178,36921,217,MIT,2017-04-12 05:07:46+00:00,2026-12-07 06:42:19+00:00,12.68,2026-12-08 02:12:11.326940+00:00
+1024554267,NousResearch/hermes-agent,https://github.com/NousResearch/hermes-agent,Python,269041,61386,54639,MIT,2025-07-22 22:22:28+00:00,2026-12-08 02:09:31+00:00,22.82,2026-12-08 02:12:11.326940+00:00
+63476337,TheAlgorithms/Python,https://github.com/TheAlgorithms/Python,Python,226691,51371,189,MIT,2016-07-16 09:44:01+00:00,2026-12-07 19:10:43+00:00,22.66,2026-12-08 02:12:11.326940+00:00
+307260205,yt-dlp/yt-dlp,https://github.com/yt-dlp/yt-dlp,Python,213712,19011,2747,Unlicense,2020-10-26 04:22:55+00:00,2026-12-06 23:03:52+00:00,8.9,2026-12-08 02:12:11.326940+00:00
+1061953414,anthropics/skills,https://github.com/anthropics/skills,Python,205555,24090,1605,Não informada,2025-09-22 15:53:31+00:00,2026-12-04 17:29:03+00:00,11.72,2026-12-08 02:12:11.326940+00:00
+888092115,microsoft/markitdown,https://github.com/microsoft/markitdown,Python,200275,15286,894,MIT,2024-11-13 19:56:40+00:00,2026-12-03 04:59:30+00:00,7.63,2026-12-08 02:12:11.326940+00:00
+58028038,521xueweihan/HelloGitHub,https://github.com/521xueweihan/HelloGitHub,Python,193666,13488,1737,Não informada,2016-05-04 06:24:11+00:00,2026-11-27 12:50:49+00:00,6.96,2026-12-08 02:12:11.326940+00:00
+614765452,Significant-Gravitas/AutoGPT,https://github.com/Significant-Gravitas/AutoGPT,Python,188346,45816,856,Não identificada,2023-03-16 09:21:07+00:00,2026-12-08 02:12:07+00:00,24.33,2026-12-08 02:12:11.326940+00:00
+155220641,huggingface/transformers,https://github.com/huggingface/transformers,Python,169725,35429,1261,Apache-2.0,2018-10-29 13:56:00+00:00,2026-12-08 00:52:21+00:00,20.87,2026-12-08 02:12:11.326940+00:00
+527591471,AUTOMATIC1111/stable-diffusion-webui,https://github.com/AUTOMATIC1111/stable-diffusion-webui,Python,165415,30955,2511,AGPL-3.0,2022-08-22 14:05:26+00:00,2026-03-02 07:00:53+00:00,18.71,2026-12-08 02:12:11.326940+00:00
+626805178,langgenius/dify,https://github.com/langgenius/dify,Python,162602,25704,1407,Não identificada,2023-04-12 07:40:24+00:00,2026-12-08 02:08:34+00:00,15.81,2026-12-08 02:12:11.326940+00:00
+1106996539,nextlevelbuilder/ui-ux-pro-max-skill,https://github.com/nextlevelbuilder/ui-ux-pro-max-skill,Python,160599,16886,91,MIT,2025-11-30 11:36:31+00:00,2026-12-07 13:04:45+00:00,10.51,2026-12-08 02:12:11.326940+00:00
+1200597263,Graphify-Labs/graphify,https://github.com/Graphify-Labs/graphify,Python,158219,15227,1853,Apache-2.0,2026-04-03 15:49:07+00:00,2026-12-07 23:15:23+00:00,9.62,2026-12-08 02:12:11.326940+00:00
+599320067,langflow-ai/langflow,https://github.com/langflow-ai/langflow,Python,157148,10506,1446,MIT,2023-02-08 22:28:03+00:00,2026-12-08 01:53:37+00:00,6.69,2026-12-08 02:12:11.326940+00:00
+1042367133,github/spec-kit,https://github.com/github/spec-kit,Python,154392,13859,266,MIT,2025-08-21 22:54:31+00:00,2026-12-08 01:21:20+00:00,8.98,2026-12-08 02:12:11.326940+00:00
+552661142,langchain-ai/langchain,https://github.com/langchain-ai/langchain,Python,150493,25247,816,MIT,2022-10-17 02:58:36+00:00,2026-12-08 01:02:32+00:00,16.78,2026-12-08 02:12:11.326940+00:00
