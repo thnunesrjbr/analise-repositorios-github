@@ -77,7 +77,13 @@ A amostra foi selecionada por quantidade de estrelas e não de forma aleatória.
 Ampliar a quantidade de registros, incluir diferentes faixas de popularidade e realizar coletas em períodos distintos para acompanhar a evolução das métricas.
 
 ## 9. Código
-Notebook: [Projeto_GitHub.ipynb](../Projeto_GitHub.ipynb). Instalar requests, pandas e matplotlib no Jupyter e executar todas as células em ordem. Token opcional via GITHUB_TOKEN. Para reproduzir dados salvos, usar REUTILIZAR_CACHE = True. Link público pendente.
+
+Notebook: [Projeto_GitHub.ipynb](../Projeto_GitHub.ipynb).
+
+Instalar requests, pandas e matplotlib no Jupyter e executar todas as células em ordem. Token opcional via GITHUB_TOKEN. Para reproduzir dados salvos, usar REUTILIZAR_CACHE = True.
+
+**Repositório do projeto:**
+https://github.com/thnunesrjbr/analise-repositorios-github
 
 ## 10. Referências
 - Aulas 4.1 e 4.2, Danilo Pereira; modelo Moodle.
